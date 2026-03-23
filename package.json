@@ -1,0 +1,39 @@
+{
+  "name": "@tommyokeefe/theme",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./styles.css": "./src/styles.css",
+    "./tailwind-preset": {
+      "types": "./src/tailwind-preset.d.ts",
+      "default": "./src/tailwind-preset.js"
+    },
+    "./theme-client": {
+      "types": "./src/theme-client.d.ts",
+      "default": "./src/theme-client.js"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "sideEffects": [
+    "./src/styles.css"
+  ],
+  "dependencies": {
+    "@fontsource-variable/arimo": "^5.1.0",
+    "@fontsource-variable/jetbrains-mono": "^5.1.1",
+    "@fontsource/lobster": "^5.1.0"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.14"
+  },
+  "peerDependencies": {
+    "tailwindcss": "^3.4.14"
+  }
+}
