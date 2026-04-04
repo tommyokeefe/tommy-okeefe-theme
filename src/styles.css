@@ -39,11 +39,11 @@
   --theme-surface-muted: 0 20 20;
   --theme-surface-backdrop: 0 23 23;
   --theme-border: 255 255 255;
-  /* Accents: CMYK primaries (unchanged from light — vivid on dark) */
-  --theme-accent: 0 255 255;
+  /* Accents: CMYK primaries muted to match header overlay in dark mode */
+  --theme-accent: 0 191 191;
   --theme-accent-foreground: 0 0 0;
-  --theme-accent-magenta: 255 0 255;
-  --theme-accent-yellow: 255 255 0;
+  --theme-accent-magenta: 191 0 191;
+  --theme-accent-yellow: 191 191 0;
   /* Cyan glow for dark mode shadows */
   --theme-shadow-color: 0 255 255;
 }
