@@ -22,6 +22,8 @@ const themePreset = {
         accent: {
           DEFAULT: "rgb(var(--theme-accent) / <alpha-value>)",
           foreground: "rgb(var(--theme-accent-foreground) / <alpha-value>)",
+          magenta: "rgb(var(--theme-accent-magenta) / <alpha-value>)",
+          yellow: "rgb(var(--theme-accent-yellow) / <alpha-value>)",
         },
       },
       borderRadius: {

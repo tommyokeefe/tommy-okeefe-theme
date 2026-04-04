@@ -4,15 +4,20 @@
 
 :root {
   color-scheme: light;
-  --theme-background: 245 245 245;
-  --theme-foreground: 23 23 23;
-  --theme-foreground-muted: 64 64 64;
-  --theme-surface: 255 255 255;
-  --theme-surface-muted: 250 250 250;
-  --theme-surface-backdrop: 245 245 245;
+  /* Base: pure white background, pure black text */
+  --theme-background: 255 255 255;
+  --theme-foreground: 0 0 0;
+  --theme-foreground-muted: 51 51 51;
+  /* Surfaces: white with a faint cyan tint */
+  --theme-surface: 240 255 255;
+  --theme-surface-muted: 235 254 254;
+  --theme-surface-backdrop: 245 255 255;
   --theme-border: 0 0 0;
-  --theme-accent: 23 23 23;
-  --theme-accent-foreground: 250 250 250;
+  /* Accents: CMYK primaries */
+  --theme-accent: 0 255 255;
+  --theme-accent-foreground: 0 0 0;
+  --theme-accent-magenta: 255 0 255;
+  --theme-accent-yellow: 255 255 0;
   --theme-shadow-color: 0 0 0;
   --theme-font-sans:
     "Arimo Variable", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
@@ -25,16 +30,22 @@
 
 :root.dark {
   color-scheme: dark;
-  --theme-background: 23 23 23;
-  --theme-foreground: 250 250 250;
-  --theme-foreground-muted: 212 212 212;
-  --theme-surface: 23 23 23;
-  --theme-surface-muted: 38 38 38;
-  --theme-surface-backdrop: 23 23 23;
+  /* Base: pure black background, pure white text */
+  --theme-background: 0 0 0;
+  --theme-foreground: 255 255 255;
+  --theme-foreground-muted: 204 204 204;
+  /* Surfaces: near-black with a faint cyan tint */
+  --theme-surface: 0 26 26;
+  --theme-surface-muted: 0 20 20;
+  --theme-surface-backdrop: 0 23 23;
   --theme-border: 255 255 255;
-  --theme-accent: 250 250 250;
-  --theme-accent-foreground: 23 23 23;
-  --theme-shadow-color: 0 0 0;
+  /* Accents: CMYK primaries (unchanged from light — vivid on dark) */
+  --theme-accent: 0 255 255;
+  --theme-accent-foreground: 0 0 0;
+  --theme-accent-magenta: 255 0 255;
+  --theme-accent-yellow: 255 255 0;
+  /* Cyan glow for dark mode shadows */
+  --theme-shadow-color: 0 255 255;
 }
 
 html,
@@ -75,5 +86,5 @@ textarea {
 }
 
 ::selection {
-  background-color: rgb(var(--theme-foreground) / 0.12);
+  background-color: rgb(var(--theme-accent) / 0.3);
 }
